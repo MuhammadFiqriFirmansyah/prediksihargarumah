@@ -1,0 +1,14 @@
+# Python environments and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local editor settings
+.vscode/
+
+# Generated experiment artifacts
+outputs/
+Laporan_Project_TIF701_Prediksi_Harga_Rumah.pdf
+
+# Assignment brief provided locally; do not redistribute with source
+Project_Kecerdasan_Buatan_TIF701.pdf
