@@ -1,0 +1,49 @@
+{
+  "dataset": "California Housing",
+  "dataset_source": "scikit-learn fetch_california_housing; original source: StatLib",
+  "dataset_license": "CC BY 4.0 (as documented by scikit-learn)",
+  "samples": 20640,
+  "features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "target": "Median house value per California census block, in units of $100,000",
+  "target_note": "The maximum observed target is 5.00001 ($500,001); the dataset is top-coded at approximately $500,000.",
+  "split": {
+    "train": 14448,
+    "validation": 3096,
+    "test": 3096,
+    "seed": 42
+  },
+  "selected_model": "ann_scaled_128_64",
+  "selected_architecture": [
+    128,
+    64
+  ],
+  "normalized_features": true,
+  "activation": "ReLU",
+  "optimizer": "Adam",
+  "loss": "Mean squared error",
+  "alpha": 0.0001,
+  "batch_size": "auto",
+  "learning_rate_init": 0.001,
+  "max_iter": 400,
+  "actual_iterations": 291,
+  "learning_curve_epochs": 400,
+  "final_test_metrics": {
+    "MAE_USD": 34178.83017462305,
+    "RMSE_USD": 50769.74908300208,
+    "R2": 0.8033153729612399
+  },
+  "baseline_test_metrics": {
+    "MAE_USD": 90409.55652867179,
+    "RMSE_USD": 114477.45322526182,
+    "R2": -6.926524700467951e-07
+  }
+}

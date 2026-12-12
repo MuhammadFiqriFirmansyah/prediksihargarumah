@@ -63,7 +63,11 @@ scikit-learn. Isinya **20.640 sampel** dengan **8 fitur numerik** dan target
 median nilai rumah dalam satuan USD 100.000. Nilai target tertinggi yang tercatat
 sekitar USD 500.001 karena data memiliki batas atas sekitar USD 500.000.
 
-Pada eksekusi pertama, scikit-learn mungkin perlu mengunduh dataset dari internet.
+**Sumber dataset:** [unduh arsip California Housing](https://ndownloader.figshare.com/files/5976036)
+atau baca [dokumentasi `fetch_california_housing`](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html).
+Program memakai API scikit-learn tersebut, yang mengunduh dan menyimpan dataset
+secara otomatis saat pertama kali dijalankan; arsip mentah tidak perlu disalin
+ke repository.
 
 ## 🚀 Mulai cepat — Windows PowerShell
 
@@ -133,8 +137,11 @@ terhadap ketentuan tugas.
 ├── generate_report.py   # Pembuatan laporan PDF
 ├── requirements.txt     # Dependensi Python
 ├── README.md            # Panduan proyek
-└── outputs/             # Dibuat saat training; tidak disertakan di Git
+└── outputs/             # Hasil eksperimen: model, metrik, CSV, dan grafik
 ```
+
+Folder `outputs/` berisi hasil run contoh dengan seed `42`. Jalankan ulang
+`train.py` untuk menghasilkan kembali artefak eksperimen.
 
 ## ⚠️ Batasan penggunaan
 
